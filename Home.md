@@ -6,3 +6,4 @@ Welcome to the HelloWorld wiki!
 _i test_
 > inyou test
 
+locally wiki edit test
